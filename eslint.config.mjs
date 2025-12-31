@@ -2,7 +2,8 @@
 
 import eslintPluginAstro from 'eslint-plugin-astro'
 
-export default [
+/** @type {import("eslint").Linter.Config[]} */
+const eslintConfig = [
   ...eslintPluginAstro.configs.recommended,
   // Ignore files
   {
@@ -13,3 +14,5 @@ export default [
     }
   }
 ]
+
+export default eslintConfig
